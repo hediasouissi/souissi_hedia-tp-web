@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dar El Yasmine | Restaurant tunisien</title>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#accueil">Dar El Yasmine</a>
+    <button id="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#accueil">Accueil</a><a href="#menu">Menu</a><a href="#apropos">À propos</a><a href="#reservation">Réservation</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div>
+        <h1>Dar El Yasmine</h1>
+        <p class="slogan">Le goût de la maison, le parfum du jasmin.</p>
+        <p>Une table tunisienne élégante où les recettes de famille rencontrent les produits frais de la Méditerranée.</p>
+        <a class="btn" href="#menu">Découvrir le menu</a>
+      </div>
+      <img src="pexels-mahmoud-yahyaoui-27599635.jpg" alt="Porte bleue en arche et couscous">
+    </section>
+
+    <section id="menu">
+      <h2>Notre carte</h2>
+      <div class="grille">
+        <article class="plat">
+          <img src="1.jpg"Brik à l’œuf">
+          <div><h3>Brik à l’œuf</h3><p>Feuille croustillante, œuf coulant, thon et câpres.</p><strong>9 TND</strong></div>
+        </article>
+        <article class="plat">
+          <img src="55.webp" alt="Salade méchouia">
+          <div><h3>Salade méchouia</h3><p>Poivrons et tomates grillés, huile d’olive, thon.</p><strong>12 TND</strong></div>
+        </article>
+        <article class="plat">
+          <img src="3.jpg" alt="Couscous à l’agneau">
+          <div><h3>Couscous à l’agneau</h3><p>Semoule fine, légumes de saison et pois chiches.</p><strong>28 TND</strong></div>
+        </article>
+        <article class="plat">
+          <img src="8.png" alt="Loup grillé">
+          <div><h3>Makrona tunisien</h3><p>Pâtes, sauce tomate, harissa, épices tunisiennes.</p><strong>38 TND</strong></div>
+        </article>
+        <article class="plat">
+          <img src="6.jpg" alt="Kleftiko d’agneau">
+          <div><h3>kamounia</h3><p>Viande d’agneau, cumin, ail, épices tunisiennes. </p><strong>42 TND</strong></div>
+        </article>
+        <article class="plat">
+          <img src="9.webp" alt="Assidat zgougou">
+          <div><h3>Assidat zgougou</h3><p>Crème de pin d’Alep, fruits secs.</p><strong>11 TND</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="apropos" class="bleu">
+      <h2>À propos</h2>
+      <div class="colonnes">
+        <div><h3>Le restaurant</h3><p>Une maison chaleureuse avec patio fleuri, pensée pour les repas en famille et entre amis.</p></div>
+        <div><h3>Notre histoire</h3><p>Fondé en 2012 par la famille Ben Salem, Dar El Yasmine est né des carnets de recettes de la grand-mère Yasmine.</p></div>
+        <div><h3>Nos spécialités</h3><p>Couscous à l’agneau, poisson grillé, brik et douceurs au zgougou.</p></div>
+      </div>
+    </section>
+
+    <section id="reservation">
+      <h2>Réserver une table</h2>
+      <form id="formulaire" novalidate>
+        <label>Nom <input type="text" id="nom"></label>
+        <label>Date <input type="date" id="date"></label>
+        <label>Heure (12:00 à 23:00) <input type="time" id="heure"></label>
+        <label>Nombre de personnes <input type="number" id="personnes" min="1" max="12"></label>
+        <button class="btn" type="submit">Réserver</button>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="colonnes">
+        <p><b>Téléphone</b><br><a href="tel:+21671000000">+216 71 000 000</a></p>
+        <p><b>Adresse</b><br>12 rue du Jasmin, Sidi Bou Saïd, Tunis</p>
+        <p><b>Email</b><br><a href="mailto:contact@darelyasmine.example">contact@darelyasmine.example</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><b>Horaires :</b> du mardi au dimanche, de 12h à 23h. Fermé le lundi.</p>
+    <p>12 rue du Jasmin, Sidi Bou Saïd. +216 71 000 000. contact@darelyasmine.example</p>
+    <p>© 2026 Dar El Yasmine (restaurant fictif)</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

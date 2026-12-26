@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertisseur d’unités</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <a class="home" href="../">Retour aux projets</a>
+  <h1>Convertisseur d’unités</h1>
+  <div class="row" id="onglets">
+    <button data-cat="longueur">Longueur</button>
+    <button data-cat="masse">Masse</button>
+    <button data-cat="temperature">Température</button>
+  </div>
+  <input id="valeur" inputmode="decimal" placeholder="Valeur à convertir" aria-label="Valeur">
+  <div class="row">
+    <select id="de" aria-label="Unité de départ"></select>
+    <button id="inverser">⇄ Inverser</button>
+    <select id="vers" aria-label="Unité d’arrivée"></select>
+  </div>
+  <output id="resultat"></output>
+</main>
+  <script src="script.js"></script>
+</body>
+</html>

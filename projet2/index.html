@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hedia souissi | CV et portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#accueil" class="logo">hedia souissi</a>
+    <button id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#accueil">Accueil</a><a href="#formation">Formation</a><a href="#experiences">Expériences</a><a href="#competences">Compétences</a><a href="#projets">Projets</a><a href="#contact">Contact</a>
+    </nav>
+    <button id="theme">Mode sombre</button>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <img src="2.jpg" alt="Photo de profil">
+      <div>
+        <h1>Hedia souissi</h1>
+        <p class="role">Étudiant(e) en BIS</p>
+        <p>Je crée des sites clairs, responsives et agréables à utiliser. Je recherche un stage pour mettre mes compétences en pratique.</p>
+        <a class="btn" href="#projets">Voir mes projets</a>
+      </div>
+    </section>
+
+    <section id="formation" class="reveal">
+      <h2>Formation</h2>
+      <article><h3>Licence en informatique de gestion </h3><p>etudiante a Esen </p></article>
+      <article><h3>Baccalauréat informatique</h3><p>lycée manouba bac2025/p></article>
+    </section>
+
+    <section id="experiences" class="reveal">
+      <h2>Expériences et stages</h2>
+      <article><h3>Stage en développement web</h3><p>STB departement informatique , été 2026. Décrivez ici vos missions et vos résultats.</p></article>
+    </section>
+
+    <section id="competences" class="reveal">
+      <h2>Compétences</h2>
+      <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li><li>SQL</li><li>c</li><li>JAVA</li><li>Travail en équipe</li><li>Français</li><li>Anglais</li><li>Arabe</li></ul>
+    </section>
+
+    <section id="projets" class="reveal">
+      <h2>Projets</h2>
+      <div class="grille">
+        <article><h3>Projet universitaire</h3><p>html,css,js,c,java</p></article>
+        <article><h3>Projet personnel</h3><p>site (html,css,js,sql).</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h2>Contact</h2>
+      <form id="form" novalidate>
+        <label>Nom <input id="nom" type="text"></label>
+        <label>Email <input id="email" type="email"></label>
+        <label>Message <textarea id="message" rows="5"></textarea></label>
+        <button class="btn" type="submit">Envoyer</button>
+        <p id="retour" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>© 2026 hedia souissi</footer>
+  <button id="haut" aria-label="Retour en haut">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

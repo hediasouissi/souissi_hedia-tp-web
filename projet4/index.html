@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre - Feuille - Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <a class="home" href="../">Retour aux projets</a>
+  <h1>Pierre - Feuille - Ciseaux</h1>
+  <p>Le premier à 5 points gagne la partie.</p>
+  <h2>Vous <span id="sj">0</span> : <span id="so">0</span> Ordinateur</h2>
+  <div class="row" id="choix">
+    <button data-c="Pierre">✊<small>Pierre</small></button>
+    <button data-c="Feuille">✋<small>Feuille</small></button>
+    <button data-c="Ciseaux">✌️<small>Ciseaux</small></button>
+  </div>
+  <div id="resultat" role="status">Choisissez votre coup.</div>
+  <button id="reset">Réinitialiser</button>
+  <h3>Historique</h3>
+  <ol id="historique" reversed></ol>
+</main>
+  <script src="script.js"></script>
+</body>
+</html>
